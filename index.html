@@ -500,13 +500,13 @@ tr.xr .xmark {
 <div class="kpi-row">
   <div class="kpi card k1">
     <div class="ki">Total Projects</div>
-    <div class="kv cnt" data-t="64" id="k1v">0</div>
+    <div class="kv cnt" data-t="66" id="k1v">0</div>
     <div class="kl">FSPV Projects — India</div>
     <div class="ks" id="k1s">33 Projects ≥50 MW · 25 Excluded (&lt;50 MW)</div>
   </div>
   <div class="kpi card k2">
     <div class="ki">Total Capacity (≥50 MW)</div>
-    <div class="kv cnt" data-t="9984" id="k2v">0</div>
+    <div class="kv cnt" data-t="10094" id="k2v">0</div>
     <div class="kl">MW Installed + Pipeline (≥50 MW)</div>
     <div class="ks" id="k2s">5,435 MW future pipeline (≥50 MW)</div>
   </div>
@@ -916,7 +916,8 @@ var execP=[
   {id:12,n:"NGEL–CSPGCL FSPV+BESS (6 MW+6MW/24 MWh)",dev:"NTPC Green+CSPGCL JV",epc:"TBD (EPC bid closed Mar 2026)",st:"Chhattisgarh",mw:6,loa:"Dec 2025 (IFB)",cod:"Mar 2026",i:1,m:"se_only"},
   {id:13,n:"NSPCL Bhilai – Maroda-2 FSPV (20 MW)",dev:"NSPCL (NTPC+SAIL JV)",epc:"U-Solar Clean Energy Solutions Pvt Ltd (₹127.47 Cr; EPC + 3-yr O&M)",st:"Chhattisgarh",mw:20,loa:"Apr 2026 (NIT); Aug 2026 (L1 / award)",cod:"2026–27",i:3,m:"se_only"},
   {id:14,n:"NTPC Green Energy Great Nicobar FSPV+BESS (20 MW)",dev:"NTPC Green Energy Ltd",epc:"Under EPC tendering (EoI Aug 2025)",st:"A&N Islands",mw:20,loa:"Aug 2025 (EoI)",cod:"2027",i:3,m:"se_only"},
-  {id:15,n:"DVC Tilaiya Additional FSPV (445 MW direct tender)",dev:"DVC",epc:"TBD (DVC direct tender to be floated)",st:"Jharkhand",mw:445,loa:"2025–26 (Under tendering)",cod:"2027–28",i:56,m:"se_only"}
+  {id:15,n:"DVC Tilaiya Additional FSPV (445 MW direct tender)",dev:"DVC",epc:"TBD (DVC direct tender to be floated)",st:"Jharkhand",mw:445,loa:"2025–26 (Under tendering)",cod:"2027–28",i:56,m:"se_only"},
+  {id:16,n:"GSECL Kadana Dam FSPV (110 MWac / 142 MWp)",dev:"GSECL (Gujarat State Electricity Corporation Ltd)",epc:"KPI Green Energy Ltd (~₹489.17 Cr; turnkey EPC + 10-yr O&M)",st:"Gujarat",mw:110,loa:"Feb 2025 (EPC NIT; bids due 12 Mar 2025); Dec 2025 (work order); foundation stone 8 Sep 2026",cod:"~18 months from work order (≈ mid-2027)",i:14,m:"ne_se"}
 ];
 var pipeP=[
   {id:1,n:"DVC Maithon FSPV Phase-2 (350 MW)",dev:"DVC",st:"Jharkhand",mw:350,nit:"2026–27 (NIT expected)",cod:"2028–29",stage:"Under Engineering (DVC FY-30 programme)",i:44,m:"se_only"},
@@ -945,7 +946,8 @@ var pipeP=[
   {id:24,n:"Ujani Reservoir FSPV + BESS (2,000 MW), Maharashtra",dev:"Govt of Maharashtra MoU (16 Apr 2026); Maharashtra Krishna Valley Development Corp. (Pune) to appoint project coordinator — developer not named",st:"Maharashtra",mw:2000,nit:"N/A — MoU signed 16 Apr 2026; no EoI/tender reported yet",cod:"Not disclosed",stage:"Proposed (MoU stage); state clarification on land/water/environment issued Nov 2026",i:250,m:"ne_se"},
   {id:25,n:"Omkareshwar FSPV Phase-2 + BESS (200 MW + min. 800 MWh)",dev:"Govt of Madhya Pradesh (Phase I by RUMSL); Phase II developer via open tender by Bid Process Coordinator",st:"Madhya Pradesh",mw:200,nit:"After MNRE approval — open tender by Bid Process Coordinator (MP Cabinet cleared 18 Nov 2026)",cod:"Not disclosed",stage:"MP Cabinet approved ISTS connectivity for 200 MW Phase II FSPV + BESS on 18 Nov 2026; awaiting MNRE approval, then open tender",i:25,m:"se_only"},
   {id:26,n:"MAHAGENCO Lower Wardha FSPV + BESS (100 MWac + 100 MW/400 MWh)",dev:"MAHAGENCO (Maharashtra State Power Generation Co. Ltd) — EPC tender",st:"Maharashtra",mw:100,nit:"Nov 2026 (NIT issued; Tender247 start date 13 Nov 2026); timeline extended — bids close 28 Dec 2026",cod:"TBD (not disclosed)",stage:"EPC tender open (bidding) — timeline extension notice, listing updated 8 Dec 2026",i:13,m:"se_only"},
-  {id:27,n:"Pragati Power PPS-III Bawana FSPV (2.904 MWp)",dev:"Pragati Power Corporation Ltd (Govt of NCT of Delhi)",st:"Delhi",mw:2.904,nit:"Nov 2026 (tender open; closes 16 Dec 2026)",cod:"TBD (not disclosed)",stage:"Supply, installation & commissioning tender open — bids close 16 Dec 2026",i:1,m:"se_only"}
+  {id:27,n:"Pragati Power PPS-III Bawana FSPV (2.904 MWp)",dev:"Pragati Power Corporation Ltd (Govt of NCT of Delhi)",st:"Delhi",mw:2.904,nit:"Nov 2026 (tender open); bid deadline extended — closes 28 Dec 2026",cod:"TBD (not disclosed)",stage:"Supply, installation & commissioning tender open — re-listed (T247 ID 107230970, updated 19 Dec 2026), bids close 28 Dec 2026",i:1,m:"se_only"},
+  {id:28,n:"MPPGCL Satpura TPS Sarni FSPV (2 MWac)",dev:"MPPGCL (Madhya Pradesh Power Generating Co. Ltd) — EPC tender",st:"Madhya Pradesh",mw:2,nit:"Dec 2026 (EPC tender issued; tender ID 2026_MPPGC_548224_1) — bids due 19 Feb 2027",cod:"12 months from PTR approval / NTP (not yet awarded)",stage:"Turnkey EPC tender open (bidding) — bids due 19 Feb 2027",i:1,m:"se_only"}
 ];
 // ============================================================
 // GLOBAL STATE — single source of truth
